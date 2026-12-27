@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "patchwarden"
+version = "0.1.0"
+description = "Safely apply code edits written by an LLM: SEARCH/REPLACE blocks, files outside the project are off limits, syntax check, run your tests and roll everything back if they fail. Zero-dependency Python."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["ai-coding", "coding-agent", "llm", "code-editing", "ai-agents", "guardrails", "patch", "developer-tools", "python"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/patchwarden"
+
+[project.scripts]
+patchwarden = "patchwarden.cli:main"
+
+[tool.ruff]
+line-length = 125
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
